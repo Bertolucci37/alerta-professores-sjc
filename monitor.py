@@ -97,6 +97,7 @@ def main():
 
     with open(STATE_FILE, "w", encoding="utf-8") as file:
         json.dump(sorted(current_links), file, ensure_ascii=False, indent=2)
+            send_telegram("✅ Teste concluído! O bot de monitoramento da Prefeitura de SJC está conectado.")
 
 
 if __name__ == "__main__":
